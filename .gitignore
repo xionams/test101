@@ -1,0 +1,3 @@
+# Personal WhatsApp export data used for local testing — never commit real chat
+# content (names, media, voice messages) to the repository.
+/samples/
